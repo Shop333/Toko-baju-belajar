@@ -1,0 +1,6 @@
+{
+  "name": "Toko Baju Modern & AI Stylist",
+  "description": "Platform e-commerce pakaian modern lengkap dengan Katalog, Admin Dashboard, Sistem Checkout & Ongkir, serta AI Stylist Asisten Fashion Pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
